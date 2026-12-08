@@ -75,8 +75,9 @@
     "statusBar.background": "#172630",
     "statusBar.foreground": "#C5D3D8",
     "statusBar.border": "#25343D",
-    "statusBar.debuggingBackground": "#B69ACB",
-    "statusBar.debuggingForeground": "#101820",
+    "statusBar.debuggingBackground": "#244B50",
+    "statusBar.debuggingForeground": "#E4F2F0",
+    "statusBar.noFolderBackground": "#172630",
 
     "editorGroupHeader.tabsBackground": "#0C141A",
     "editorGroupHeader.tabsBorder": "#25343D",
