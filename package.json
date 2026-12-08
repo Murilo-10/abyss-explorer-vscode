@@ -1,0 +1,24 @@
+
+{
+  "name": "abyss-explorer",
+  "displayName": "Abyss Explorer",
+  "description": "A dark VS Code theme inspired by the mysterious depths of Made in Abyss.",
+  "version": "0.1.0",
+  "publisher": "Murilo__0",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Abyss Explorer",
+        "uiTheme": "vs-dark",
+        "path": "./themes/abyss-explorer-color-theme.json"
+      }
+    ]
+  }
+}
