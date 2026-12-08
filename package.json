@@ -4,7 +4,7 @@
   "displayName": "Abyss Explorer",
   "description": "A dark VS Code theme inspired by the mysterious depths of Made in Abyss.",
   "version": "0.1.0",
-  "publisher": "Murilo__0",
+  "publisher": "Murilo0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.85.0"
