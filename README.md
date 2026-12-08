@@ -1,9 +1,35 @@
-
 # Abyss Explorer
 
 A dark Visual Studio Code theme inspired by the mysterious atmosphere, ancient artifacts, and bioluminescent depths of *Made in Abyss*.
 
-Abyss Explorer combines deep blue-gray backgrounds with turquoise, mineral blue, botanical green, violet, and warm golden accents to create a comfortable environment for coding.
+Abyss Explorer combines deep blue-gray backgrounds with turquoise, mineral blue, botanical green, violet, and warm golden accents to create a distinctive coding environment.
+
+## Preview
+
+### JavaScript
+![Abyss Explorer - JavaScript](screenshots/javascript.png)
+
+### HTML & CSS
+![Abyss Explorer - HTML and CSS](screenshots/html-css.png)
+
+### Terminal
+![Abyss Explorer - Terminal](screenshots/terminal.png)
+
+## Installation
+
+Install **Abyss Explorer** directly from the Visual Studio Code Marketplace:
+
+**[Install Abyss Explorer](https://marketplace.visualstudio.com/items?itemName=Murilo0.abyss-explorer)**
+
+Alternatively, follow these steps:
+
+1. Open Visual Studio Code.
+2. Go to Extensions (`Ctrl + Shift + X`).
+3. Search for `Abyss Explorer`.
+4. Click **Install**.
+5. Open the Command Palette (`Ctrl + Shift + P`).
+6. Select `Preferences: Color Theme`.
+7. Choose **Abyss Explorer**.
 
 ## Color Palette
 
@@ -29,18 +55,17 @@ Abyss Explorer combines deep blue-gray backgrounds with turquoise, mineral blue,
 - Matching editor, sidebar, tabs, and panel colors
 - Designed for long coding sessions
 
-## Installation
+## Links
 
-The theme will be available through the Visual Studio Code Marketplace.
-
-For now, you can clone this repository and run it locally as a VS Code extension in development mode.
+- [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Murilo0.abyss-explorer)
+- [GitHub Repository](https://github.com/Murilo-10/abyss-explorer-vscode)
 
 ## Inspiration
 
 Inspired by the atmosphere and visual identity of *Made in Abyss*.
 
-This is an independent fan-made project and is not affiliated with or endorsed by the creators or rights holders of *Made in Abyss*.
+This is an independent fan-made project and is not affiliated with, endorsed by, or associated with the creators or rights holders of *Made in Abyss*.
 
 ## License
 
-MIT License.
+MIT License. See [LICENSE](LICENSE) for details.

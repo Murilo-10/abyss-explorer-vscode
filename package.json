@@ -6,6 +6,10 @@
   "version": "0.1.0",
   "publisher": "Murilo0",
   "license": "MIT",
+  "repository": {
+  "type": "git",
+  "url": "https://github.com/Murilo-10/abyss-explorer-vscode.git"
+},
   "engines": {
     "vscode": "^1.85.0"
   },
